@@ -1,0 +1,154 @@
+{
+    "Nivel 1": [
+        {
+            "texto": "Qual destes alimentos é mais saudável para um lanche diário?",
+            "opcoes": ["Maçã", "Batatas fritas"],
+            "correta": "Maçã",
+            "dificuldade": "Fácil"
+        },
+        {
+            "texto": "Quantas refeições principais devemos procurar fazer ao longo do dia?",
+            "opcoes": ["Apenas uma", "Pequeno-almoço, almoço e jantar"],
+            "correta": "Pequeno-almoço, almoço e jantar",
+            "dificuldade": "Fácil"
+        },
+        {
+            "texto": "Qual destas bebidas é a melhor para manter o corpo hidratado?",
+            "opcoes": ["Água", "Refrigerante"],
+            "correta": "Água",
+            "dificuldade":"Fácil"
+        },
+        {
+            "texto": "Qual destes alimentos é uma fonte de proteína?",
+            "opcoes": ["Ovo", "Rebuçado"],
+            "correta": "Ovo",
+            "dificuldade":"Fácil"
+        },
+        {
+            "texto": "Porque é que devemos comer fruta e legumes?",
+            "opcoes": ["Porque fornecem vitaminas e minerais", "Porque substituem todas as outras refeições"],
+            "correta": "Porque fornecem vitaminas e minerais",
+            "dificuldade":"Fácil"
+        },
+        {
+            "texto": "Qual destas opções é um pequeno-almoço equilibrado?",
+            "opcoes": ["Leite, pão e fruta", "Apenas um pacote de batatas fritas"],
+            "correta": "Leite, pão e fruta",
+            "dificuldade":"Fácil"
+        }
+    ],
+    "Nivel 2": [
+        {
+            "texto": "Porque é que é importante praticar exercício físico?",
+            "opcoes": ["Ajuda a fortalecer o corpo e a melhorar a saúde", "Faz com que o corpo deixe de precisar de descansar"],
+            "correta": "Ajuda a fortalecer o corpo e a melhorar a saúde",
+            "dificuldade": "Fácil/Intermédio"
+        },
+        {
+            "texto": "Quanto tempo de atividade física diária é recomendado para crianças e jovens dos 5 aos 17 anos?",
+            "opcoes": ["Pelo menos 60 minutos", "Apenas 10 minutos"],
+            "correta": "Pelo menos 60 minutos",
+            "dificuldade":"Fácil/Intermédio"
+        },
+        {
+            "texto": "Quando devemos lavar as mãos?",
+            "opcoes": ["Antes de comer e depois de ir à casa de banho", "Apenas quando estão visivelmente sujas"],
+            "correta": "Antes de comer e depois de ir à casa de banho",
+            "dificuldade": "Fácil/Intermédio"
+        },
+        {
+            "texto": "Porque é que devemos lavar os dentes?",
+            "opcoes": ["Para prevenir cáries e manter a saúde oral", "Apenas para ter um sorriso bonito"],
+            "correta": "Para prevenir cáries e manter a saúde oral",
+            "dificuldade": "Fácil/Intermédio"
+        },
+        {
+            "texto": "O que devemos fazer depois de praticar exercício físico?",
+            "opcoes": ["Hidratarmo-nos e deixar o corpo recuperar", "Evitar beber água durante todo o dia"],
+            "correta": "Hidratarmo-nos e deixar o corpo recuperar",
+            "dificuldade": "Fácil/Intermédio"
+        },
+        {
+            "texto": "Qual destas atividades contribui para uma vida mais ativa?",
+            "opcoes": ["Caminhar ou andar de bicicleta", "Passar o dia inteiro sentado"],
+            "correta": "Caminhar ou andar de bicicleta",
+            "dificuldade": "Fácil/Intermédio"
+        }
+    ],
+    "Nivel 3": [
+        {
+            "texto": "O que devemos fazer quando nos sentimos muito tristes ou ansiosos?",
+            "opcoes": ["Procurar conversar com alguém de confiança", "Guardar sempre os sentimentos só para nós"],
+            "correta": "Procurar conversar com alguém de confiança",
+            "dificuldade": "Intermédio"
+        },
+        {
+            "texto": "Porque é que é importante dormir bem?",
+            "opcoes": ["Ajuda na concentração, na memória e na recuperação do corpo", "Faz com que não precisemos de praticar exercício"],
+            "correta": "Ajuda na concentração, na memória e na recuperação do corpo",
+            "dificuldade": "Intermédio"
+        },
+        {
+            "texto": "O que são as vacinas?",
+            "opcoes": ["Uma forma de ajudar a prevenir determinadas doenças", "Medicamentos utilizados apenas quando estamos doentes"],
+            "correta": "Uma forma de ajudar a prevenir determinadas doenças",
+            "dificuldade": "Intermédio"
+        },
+        {
+            "texto": "Como podemos prevenir a transmissão de algumas doenças?",
+            "opcoes": ["Lavar as mãos e cumprir os cuidados de higiene", "Partilhar sempre objetos pessoais"],
+            "correta": "Lavar as mãos e cumprir os cuidados de higiene",
+            "dificuldade":"Intermédio"
+        },
+        {
+            "texto": "O que devemos fazer quando alguém sofre de bullying e começa a sentir-se mal emocionalmente?",
+            "opcoes": ["Apoiar a pessoa e procurar a ajuda de um adulto de confiança", "Ignorar a situação"],
+            "correta": "Apoiar a pessoa e procurar a ajuda de um adulto de confiança",
+            "dificuldade": "Intermédio"
+        },
+        {
+            "texto": "Porque é que é importante falar sobre saúde mental?",
+            "opcoes": ["Porque o bem-estar psicológico também faz parte da saúde", "Porque só os adultos é que têm problemas emocionais"],
+            "correta": "Porque o bem-estar psicológico também faz parte da saúde",
+            "dificuldade": "Intermédio"
+        }
+    ],
+    "Nivel 4": [
+        {
+            "texto": "O que pretende alcançar o ODS 3?",
+            "opcoes": ["Garantir uma vida saudável e promover o bem-estar para todos", "Garantir que todas as pessoas pratiquem desporto profissional"],
+            "correta": "Garantir uma vida saudável e promover o bem-estar para todos",
+            "dificuldade": "Dificil"
+        },
+        {
+            "texto": "Porque é que é importante ter acesso a cuidados de saúde?",
+            "opcoes": ["Para prevenir, diagnosticar e tratar doenças", "Apenas para receber medicamentos"],
+            "correta": "Para prevenir, diagnosticar e tratar doenças",
+            "dificuldade": "Dificil"
+        },
+        {
+            "texto": "O que pode acontecer quando uma pessoa consome frequentemente alimentos com muito açúcar?",
+            "opcoes": ["Pode aumentar o risco de problemas de saúde, como cáries e excesso de peso", "O organismo deixa de precisar de outros nutrientes"],
+            "correta": "Pode aumentar o risco de problemas de saúde, como cáries e excesso de peso",
+            "dificuldade": "Dificil"
+        },
+        {
+            "texto": "Qual é a melhor atitude perante uma pessoa que está a sofrer emocionalmente?",
+            "opcoes": ["Ouvir sem julgar e incentivar a procura de ajuda", "Dizer que os seus problemas não têm importância"],
+            "correta": "Ouvir sem julgar e incentivar a procura de ajuda",
+            "dificuldade": "Dificil"
+        },
+        {
+            "texto": "Porque é que é importante garantir cuidados de saúde para todas as pessoas?",
+            "opcoes": ["Porque todas as pessoas devem ter oportunidades de acesso à saúde", "Porque apenas as pessoas com mais dinheiro precisam de cuidados médicos"],
+            "correta": "Porque todas as pessoas devem ter oportunidades de acesso à saúde",
+            "dificuldade": "Dificil"
+        },
+        {
+            "texto": "Qual destas opções representa melhor um estilo de vida saudável?",
+            "opcoes": ["Alimentação equilibrada, exercício, sono adequado e cuidado com a saúde mental", "Alimentação desequilibrada, poucas horas de sono e falta de atividade física"],
+            "correta": "Alimentação equilibrada, exercício, sono adequado e cuidado com a saúde mental",
+            "dificuldade": "Dificil"
+        }
+    ]
+}

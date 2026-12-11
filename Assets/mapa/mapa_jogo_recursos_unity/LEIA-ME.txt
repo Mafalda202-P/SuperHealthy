@@ -1,0 +1,20 @@
+MAPA JOGO — recursos extraídos para Unity
+
+Conteúdo:
+- mapa-jogo.tmx: mapa exportado em formato TMX.
+- mapa-jogo.tilemap.json: projeto original do TileMap Studio.
+- RPG Urban (demo).png: tileset extraído do JSON.
+- Grass over Dirt · SpriteLab.png: tileset extraído do JSON.
+
+Os nomes dos PNG foram preservados para corresponder às referências de imagem
+existentes no ficheiro TMX.
+
+Dados confirmados:
+- Mapa: 90 x 60 tiles
+- Tile size do mapa: 48 x 48 px
+- 4 camadas
+- 2 tilesets
+
+O pacote reúne os recursos necessários. Ainda será necessário importar o TMX
+no Unity com um importador compatível; o pacote não cria automaticamente
+a cena, o jogador ou as colisões.

@@ -1,0 +1,31 @@
+using UnityEngine;
+using UnityEngine.SceneManagement;
+
+public class PortaCasa : MonoBehaviour
+{
+    [Header("Qual o nível desta casa? (ex: Nível 1, Nível 2...)")]
+    public string nivelDaCasa = "Nível 1";
+
+    [Header("Distância para o jogador reaparecer fora da porta")]
+    public Vector2 deslocamentoSaida = new Vector2(0f, -1.5f);
+
+    private void OnTriggerEnter2D(Collider2D other)
+    {
+        if (other.CompareTag("Player"))
+        {
+            // Guarda a cena do mapa e o nível da casa onde entrou
+            PlayerPrefs.SetString("NivelAnterior", SceneManager.GetActiveScene().name);
+            PlayerPrefs.SetString("NivelQuizAtual", nivelDaCasa);
+
+            // Guarda a posição fora da porta para quando voltar do Quiz
+            Vector3 posSaida = other.transform.position + (Vector3)deslocamentoSaida;
+            PlayerPrefs.SetFloat("PosX", posSaida.x);
+            PlayerPrefs.SetFloat("PosY", posSaida.y);
+            PlayerPrefs.SetInt("TemPosicaoGuardada", 1);
+            PlayerPrefs.Save();
+
+            // Muda para a cena do Quiz (o mapa e o jogador desaparecem)
+            SceneManager.LoadScene("Quiz");
+        }
+    }
+}
