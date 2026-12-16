@@ -13,7 +13,7 @@ public class Pergunta
 public class GestorPerguntas : MonoBehaviour
 {
     [Header("Configuração do Ficheiro")]
-    public string nomeFicheiroJson = "questões";
+    public string nomeFicheiroJson = "questoes";
 
     [Header("Aleatoriamente")]
     public bool baralharPerguntas = true;

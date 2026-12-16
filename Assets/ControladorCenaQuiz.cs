@@ -7,15 +7,17 @@ public class ControladorCenaQuiz : MonoBehaviour
     [Header("Ligações aos Scripts e Textos da Cena Quiz")]
     public GestorPerguntas gestorPerguntas;
     public TextMeshProUGUI textoPergunta;
-    public TextMeshProUGUI[] textosOpcoes; // Liga aqui os 4 textos dos botões de resposta
+    public TextMeshProUGUI[] textosOpcoes; // Liga aqui os 2 textos dos botões de resposta
 
     void Start()
     {
-        // 1. Lê o nível que a PortaCasa guardou (ex: "Nível 1")
-        string nivel = PlayerPrefs.GetString("NivelQuizAtual", "Nível 1");
+        string nivel = PlayerPrefs.GetString("NivelQuizAtual", "Nivel 1");
         gestorPerguntas.CarregarPerguntasDoNivel(nivel);
+        MostrarPerguntaAtual();
+    }
 
-        // 2. Pede a pergunta ao teu GestorPerguntas e escreve no ecrã
+    void MostrarPerguntaAtual()
+    {
         Pergunta pergunta = gestorPerguntas.ObterPerguntaAtual();
         if (pergunta != null)
         {
@@ -29,9 +31,15 @@ public class ControladorCenaQuiz : MonoBehaviour
                 }
             }
         }
+        else
+        {
+            // Acabaram as perguntas deste nível: volta para o mapa ("0")
+            string cenaMapa = PlayerPrefs.GetString("NivelAnterior", "0");
+            SceneManager.LoadScene(cenaMapa);
+        }
     }
 
-    // Ligar aos 4 botões de resposta no Inspector (passando 0, 1, 2 e 3)
+    // Ligar aos 2 botões de resposta no Inspector (passando 0 e 1)
     public void Responder(int indice)
     {
         if (indice < 0 || indice >= textosOpcoes.Length) return;
@@ -48,8 +56,8 @@ public class ControladorCenaQuiz : MonoBehaviour
             Debug.Log("Resposta errada!");
         }
 
-        // Volta para a cena do mapa ("0") onde o SpawnerJogador faz o jogador reaparecer
-        string cenaMapa = PlayerPrefs.GetString("NivelAnterior", "0");
-        SceneManager.LoadScene(cenaMapa);
+        // Avança para a próxima pergunta do nível
+        gestorPerguntas.AvancarPergunta();
+        MostrarPerguntaAtual();
     }
 }

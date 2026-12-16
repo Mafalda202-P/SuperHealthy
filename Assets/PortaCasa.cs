@@ -4,7 +4,7 @@ using UnityEngine.SceneManagement;
 public class PortaCasa : MonoBehaviour
 {
     [Header("Qual o nível desta casa? (ex: Nível 1, Nível 2...)")]
-    public string nivelDaCasa = "Nível 1";
+    public string nivelDaCasa = "Nivel 1";
 
     [Header("Distância para o jogador reaparecer fora da porta")]
     public Vector2 deslocamentoSaida = new Vector2(0f, -1.5f);
@@ -25,7 +25,7 @@ public class PortaCasa : MonoBehaviour
             PlayerPrefs.Save();
 
             // Muda para a cena do Quiz (o mapa e o jogador desaparecem)
-            SceneManager.LoadScene("Quiz");
+            SceneManager.LoadScene(nivelDaCasa);
         }
     }
 }
