@@ -1,0 +1,5 @@
+Ponham aqui as 4 imagens de fundo, com estes nomes:
+fundo1 = a mais lilás (pouco saudável, saúde abaixo de 40%)
+fundo2 = saúde de 40 a 59%
+fundo3 = saúde de 60 a 79%
+fundo4 = a mais verde (saúde de 80% ou mais)

@@ -3,7 +3,7 @@ using UnityEngine.SceneManagement;
 
 public class PortaCasa : MonoBehaviour
 {
-    [Header("Qual o nível desta casa? (ex: Nível 1, Nível 2...)")]
+    [Header("Nome da cena desta casa, sem acento (ex: Nivel 1, Nivel 2...)")]
     public string nivelDaCasa = "Nivel 1";
 
     [Header("Distância para o jogador reaparecer fora da porta")]
@@ -13,6 +13,9 @@ public class PortaCasa : MonoBehaviour
     {
         if (other.CompareTag("Player"))
         {
+            // Porta trancada: mostra o aviso e não deixa entrar
+            if (!SomSaude.PodeEntrar(nivelDaCasa)) return;
+
             // Guarda a cena do mapa e o nível da casa onde entrou
             PlayerPrefs.SetString("NivelAnterior", SceneManager.GetActiveScene().name);
             PlayerPrefs.SetString("NivelQuizAtual", nivelDaCasa);
